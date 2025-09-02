@@ -1,0 +1,45 @@
+.modebar-container * {
+    visibility: hidden;
+   }
+  
+   .draggable {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    max-width: 200px;
+    border: 1px solid #dedede;
+  }
+  
+  .draggable-panel { 
+    padding: 10px;
+    background-color: #ffffff;
+    width: 150px;
+  }
+  
+  .draggable-content {
+    padding: 15px;
+    background-color: #ffffff;
+  }
+  
+  .container {
+    border: 1px solid #cfcfcf;
+    width: 720px;
+  }
+  
+  .App {
+    background-color: #ffffff;
+    width: 100px;
+  }
+  .js-plotly-plot .plotly .cursor-pointer {
+    cursor: auto !important;
+  }
+  
+  .legend-data {
+    cursor: default;
+    margin: 2px;
+    font-size: small;
+  }
+  
+  .draggable-panel {
+    padding: 0px;
+  }

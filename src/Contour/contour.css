@@ -1,0 +1,32 @@
+.modebar-container * {
+    visibility: hidden;
+   }
+  
+   .dx-contour-graph-draggable {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    max-width: 200px;
+    border: 1px solid #dedede;
+  }
+  
+  .dx-contour-graph-draggable-panel { 
+    padding: 0px;
+    background-color: #ffffff;
+    width: 150px;
+  }
+  
+  .dx-contour-graph-container {
+    border: 1px solid #cfcfcf;
+    width: 720px;
+  }
+  
+  .js-plotly-plot .plotly .cursor-pointer {
+    cursor: auto !important;
+  }
+  
+  .dx-legend-data {
+    cursor: default;
+    margin: 2px;
+    font-size: small;
+  }
